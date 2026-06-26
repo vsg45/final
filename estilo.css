@@ -1,0 +1,299 @@
+*{
+box-sizing:border-box;
+}
+body{
+font-size:16px;
+font-family: arial,helveltica,sans-serif;
+line-height: 1.4em; 
+background: #F5F5DC; /* Fondo general en Beige claro */
+}
+
+.contenedor{
+    width: 980px;
+    margin: 0 auto;
+}
+
+.encabezado{ 
+background: #E6E6FA; /* Fondo Lila suave */
+overflow: hidden;
+}
+.logo{
+    float: left;
+   position: relative;
+    top: 15px; 
+}
+.encabezado nav{ 
+float: right; 
+}
+.encabezado nav ul{ 
+margin: 0;
+padding: 0;
+list-style: none;
+}
+.encabezado nav ul li{ 
+display: inline-block;
+margin-right: -4px;
+}
+.encabezado nav ul li a{ 
+display: block;
+color: #4B0082; /* Texto índigo oscuro para contraste */
+padding: 28px;
+border-left: 1px solid #D8BFD8; /* Borde lila oscuro/cardo */
+text-decoration: none;
+}
+/*cambio de color*/
+.encabezado nav ul li a:hover{ 
+background: #D8BFD8; /* Fondo lila oscuro al pasar el mouse */
+color: #fff;
+}
+/*------------------------------------
+PRESENTACION
+-------------------------------------*/ 
+.presentacion{
+  /* Degradado suave de blanco a beige */
+  background: radial-gradient(280px at 25% 10%, #FFFFFF, #F5F5DC);
+  overflow: hidden;
+  border-bottom: 3px solid #D8BFD8; 
+}  
+.introduccion-presentacion{
+    float: left;
+}
+.introduccion-presentacion h1{
+    color: #4B0082; /* Titulo principal índigo */
+    font-size: 2.625em; 
+    text-shadow: 1px 1px 0px #E6E6FA; /* Sombra lila muy sutil */
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+   line-height: 0.7em; 
+} 
+.introduccion-presentacion h1 span{
+    color: #4B0082;
+    font-size: 0.38em; 
+}
+/*------------aprender------------mas*/
+a.aprender-mas{
+    font-size: 2.1875em;
+    border: 1px solid #D8BFD8;
+    padding: 30px 50px;
+    display: block;
+    text-align: center;
+    margin: 10px 40px;
+    color: #4B0082; /* Texto índigo */
+    text-decoration: none;
+    text-shadow: 1px 1px 0 #FFF;
+    border-radius: 10px;
+    background: linear-gradient(to top, #E6E6FA, #FFFFFF); /* Degradado lila a blanco */
+    box-shadow: 0 4px 0 0 #D8BFD8,
+                0 0 15px 5px #E6E6FA; /* Sombra suave */
+} 
+a.aprender-mas:hover{
+    box-shadow: 0 0 15px 5px #D8BFD8;
+}
+.presentacion img{
+    float: right;
+    position: relative;
+    top: 30px;
+}
+/*****************************************************************
+/*------------Acceso-rapido------------*/
+.acceso-rapido{
+    background: #E6E6FA; /* Fondo Lila suave */
+    overflow: hidden;
+    border-bottom: 3px solid #D8BFD8;
+}
+.acceso-rapido h2 {
+    color: #4B0082;
+    font-size: 1.87em;
+    text-shadow: 1px 1px 0 #FFF; /* Sombra blanca para dar luz */
+    text-align: center;
+    border-bottom: 3px solid #D8BFD8;
+    padding-bottom: 16px;
+}
+.acceso-rapido figure{
+    display: inline-block;
+    text-align: center;
+    width: 25%;
+    margin: 0 -4px 0 0;
+    padding: 0px;
+}
+.acceso-rapido h3{
+   font-size: 1.1875em;
+    margin-top: 9px;
+    margin-bottom: 20px; 
+}
+.acceso-rapido h3 a{
+    color: #4B0082; /* Enlaces en índigo */
+    text-shadow: 1px 1px 0 #FFF;
+    font-weight: normal;
+}
+.acceso-rapido h3 a:hover{
+    text-decoration: none;
+    color: #8A2BE2; /* Un tono un poco más brillante al pasar el mouse */
+}
+/*---------bloque contenido----------*/
+.bloque-contenido{
+    overflow: hidden; 
+}
+.bloque-contenido .contenedor{ 
+    display: table;  
+}
+.articulos { 
+    background: #FFFFFF; /* Fondo blanco para que los artículos destaquen limpio */
+    width: 65%; 
+    display: table-cell;  
+    padding-right: 30px; 
+}
+.articulos article{  
+    margin-bottom: 10px;
+}
+.articulos h2{  
+    color: #4B0082;
+    font-size: 1.625em;
+    border-bottom: 3px solid #D8BFD8;
+    padding-bottom: 25px;
+}
+.articulos img{  
+    float: left;
+    margin-right: 10px;
+    position: relative; 
+    top: 5px;           
+}
+.articulos article h1{  
+    font-size: 1.25em;  
+    margin: 8px 0 8px 0;  
+}
+.articulos article h1 a{   
+    color: #4B0082;  
+    text-decoration: none; /* Corrección del 'fff' original */
+}
+.articulos article h1 a:hover{  
+    text-decoration: underline;
+}
+.articulos article p{  
+    margin: 0;
+    text-align: justify;
+    font-size: 0.875em; 
+    color: #333333; /* Gris oscuro para el texto normal */
+}
+.complementario{    
+    background: #F5F5DC; /* Fondo Beige para la barra lateral */
+    width: 35%; 
+    display: table-cell; 
+    padding: 0 20px 20px; 
+}
+.complementario h2{   
+    font-size: 1.625em; 
+    color: #4B0082;
+    font-weight: normal;
+    text-align: center;
+}
+.complementario ul{   
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.complementario ul li{ 
+    background: url("imagen/icon.png") no-repeat left center;
+    padding-left: 24px;
+    margin-bottom: 8px;
+}
+.complementario ul li a{ 
+    color: #4B0082; /* Texto índigo */
+    text-decoration: none;
+}
+.complementario ul li a:hover{ 
+    color: #8A2BE2;
+    text-decoration: underline; 
+}
+/***********************************************************************/
+/************** suscripcion */
+.suscripcion{  
+    overflow: hidden;
+    background: #D8BFD8; /* Fondo lila oscuro/cardo para contrastar */
+    margin-top: 20px;  
+    padding: 20px;
+}
+.suscripcion h2{ 
+    float: left;
+    font-size: 1.625em; 
+    color: #FFFFFF; /* Título blanco sobre fondo lila oscuro */
+    font-weight: normal;
+}
+.suscripcion form{  
+    float: right;
+    position: relative; 
+    top: 20px;   
+}
+.suscripcion form input{   
+    border: 1px solid #E6E6FA;
+    padding: 10px;
+    border-radius: 4px;
+}
+.suscripcion form input[type="submit"]{ 
+    border: 1px solid #4B0082;
+    padding: 10px;
+    background: #4B0082; /* Botón en índigo */
+    color: #FFFFFF;
+    text-shadow: none;
+    box-shadow: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.suscripcion form input[type="submit"]:hover{ 
+    background: #E6E6FA; /* Cambia a lila claro al pasar el mouse */
+    color: #4B0082;
+}
+/***********pie de pagina**************/
+.piedepagina{   
+    background: #F5F5DC; /* Fondo Beige */
+    padding: 20px 0; 
+    border-top: 2px solid #D8BFD8;
+}
+.piedepagina .contenedor{   
+    display: table;
+}
+.piedepagina small{  
+    display: table-cell;
+    color: #4B0082;  
+}
+.piedepagina nav{ 
+    display: table-cell;
+    text-align: right; 
+}
+.piedepagina nav ul{ 
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.piedepagina nav ul li{ 
+    display: inline-block;
+    padding-left: 10px;  
+}
+.piedepagina nav ul li a{ 
+    color: #4B0082;
+    text-decoration: none;
+}
+.piedepagina nav ul li a:hover{ 
+    color: #8A2BE2;
+    text-decoration: underline;
+}
+/*************Redes sociales***************/
+.social{
+    position: fixed;
+    top: 30%;
+    right: 0;
+}
+.social a{
+    display: block;
+    margin-bottom: 4px;
+    opacity: 0.8;
+}
+.social a:hover{
+    opacity: 1;
+}
+.social img{
+    border-radius: 50%;
+    display: block;
+}

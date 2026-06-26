@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoModerna | Servicios de Cambio Climático</title>
+    <style>
+        /* --- PALETA DE COLORES Y VARIABLES --- */
+        :root {
+            --beige-light: #F9F6F0;
+            --beige-medium: #EAE3D2;
+            --lila-light: #E8DFF5;
+            --lila-main: #9B72AA;
+            --lila-dark: #4D375D;
+            --text-dark: #2C252F;
+            --white: #FFFFFF;
+        }
+
+        /* --- ESTILOS GENERALES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--beige-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* --- NAVBAR --- */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(77, 55, 93, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--lila-dark);
+        }
+
+        .logo span {
+            color: var(--lila-main);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--lila-main);
+        }
+
+        .btn-contact {
+            background-color: var(--lila-main);
+            color: var(--white);
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn-contact:hover {
+            background-color: var(--lila-dark);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(135deg, var(--lila-light) 0%, var(--beige-medium) 100%);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: var(--lila-dark);
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            color: var(--text-dark);
+        }
+
+        .hero .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn-primary {
+            background-color: var(--lila-dark);
+            color: var(--white);
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--lila-dark);
+            border: 2px solid var(--lila-dark);
+            padding: 10px 28px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-primary:hover { transform: translateY(-2px); }
+        .btn-secondary:hover {
+            background-color: var(--lila-dark);
+            color: var(--white);
+        }
+
+        /* --- SERVICIOS --- */
+        .services {
+            padding: 80px 0;
+            background-color: var(--beige-light);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            color: var(--lila-dark);
+            margin-bottom: 50px;
+        }
+
+        .grid-services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 100px));
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: var(--white);
+            padding: 40px 30px;
+            border-radius: 12px;
+            border-top: 5px solid var(--lila-main);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--lila-dark);
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        /* --- STATS BANNER --- */
+        .stats {
+            background-color: var(--lila-dark);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .grid-stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .stat-item h2 {
+            font-size: 42px;
+            color: var(--lila-light);
+        }
+
+        /* --- CONTACTO --- */
+        .contact {
+            padding: 80px 0;
+            background-color: var(--beige-medium);
+        }
+
+        .contact-form {
+            background-color: var(--white);
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--lila-dark);
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--lila-light);
+            border-radius: 5px;
+            background-color: var(--beige-light);
+            color: var(--text-dark);
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: 2px solid var(--lila-main);
+        }
+
+        .btn-submit {
+            background-color: var(--lila-main);
+            color: var(--white);
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--lila-dark);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--beige-light);
+            text-align: center;
+            padding: 30px 0;
+            font-size: 14px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .nav-links, .btn-contact { display: none; }
+            .hero h1 { font-size: 32px; }
+            .grid-stats { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <header>
+        <div class="container nav">
+            <div class="logo">Clima<span>Lila</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#impacto">Nuestro Impacto</a></li>
+            </ul>
+            <a href="#contacto" class="btn-contact">Hablemos</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Consultoría y Acción por el Cambio Climático</h1>
+            <p>Ayudamos a empresas e instituciones a mitigar su huella de carbono, adaptarse a las nuevas normativas ambientales y construir un futuro sostenible.</p>
+            <div class="cta-buttons">
+                <a href="#servicios" class="btn-primary">Ver Servicios</a>
+                <a href="#contacto" class="btn-secondary">Saber Más</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios Ambientales</h2>
+            <div class="grid-services">
+                <div class="card">
+                    <h3>Cálculo de Huella de Carbono</h3>
+                    <p>Medimos y analizamos las emisiones de gases de efecto invernadero de tu organización para diseñar estrategias de reducción efectivas.</p>
+                </div>
+                <div class="card">
+                    <h3>Estrategias de Adaptación</h3>
+                    <p>Evaluamos los riesgos climáticos específicos de tu sector y creamos planes de resiliencia a medio y largo plazo.</p>
+                </div>
+                <div class="card">
+                    <h3>Certificaciones Verdes</h3>
+                    <p>Te guiamos en el proceso de obtención de normativas internacionales y sellos de sostenibilidad reconocidos globalmente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER DE ESTADÍSTICAS -->
+    <section id="impacto" class="stats">
+        <div class="container grid-stats">
+            <div class="stat-item">
+                <h2>+150k</h2>
+                <p>Toneladas de CO2 Mitigadas</p>
+            </div>
+            <div class="stat-item">
+                <h2>45</h2>
+                <p>Empresas Asesoradas</p>
+            </div>
+            <div class="stat-item">
+                <h2>100%</h2>
+                <p>Compromiso Verde</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Comienza la Transformación Climática</h2>
+            <div class="contact-form">
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Gracias! Nos pondremos en contacto pronto.');">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" required placeholder="ejemplo@correo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">¿En qué podemos ayudarte?</label>
+                        <textarea id="message" rows="4" required placeholder="Cuéntanos sobre tu proyecto u organización..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ClimaLila. Todos los derechos reservados. Diseñado para un futuro sostenible.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
